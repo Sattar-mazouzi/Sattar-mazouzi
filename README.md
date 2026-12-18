@@ -10,7 +10,7 @@ During my PhD, I specialized in **energy optimization for hybrid vehicles**. My 
 ---
 
 ## 🔬 Research & Interests  
-- **PhD Focus**: Energy optimization strategies for hybrid vehicles using intelligent control and fuzzy logic-based EMS, IoT
+- **PhD Focus**: Energy optimization strategies for hybrid vehicles using intelligent control and fuzzy logic-based EMS, IoT. 
 - **Domains**: Embedded systems, electronics, optimization, intelligent systems.  
 - **Interests**:  
   - Sustainable energy and hybrid vehicle technologies  
@@ -24,9 +24,10 @@ During my PhD, I specialized in **energy optimization for hybrid vehicles**. My 
 
 **Programming & Development**  
 - C/C++, Python (OOP, Data Analysis, Machine Learning)  
-- ARM Cortex-M, ESP32, STM32  
+- ARM Cortex-M, ESP32, STM32, 
 - FreeRTOS, Zephyr RTOS, ESP-IDF, MATLAB/Simulink
-- AI Code  
+- PCB (KiCad, Altuim)
+- Vibe Coder (Web apps, Android apps)  
 
 **Tools & Environments**  
 - Git/GitHub, Docker, QEMU simulation  
@@ -61,10 +62,11 @@ During my PhD, I specialized in **energy optimization for hybrid vehicles**. My 
 
 ## 📫 Contact / Connect  
 - **Portfolio**: [portfolio.abdesattarmazouzi.workers.dev](https://portfolio.abdesattarmazouzi.workers.dev/)  
-- **GitHub**: [github.com/abdesattar-mazouzi](https://github.com/Sattar-mazouzi/)  
-- **LinkedIn**: [linkedin.com/in/abdesattar-mazouzi](https://www.linkedin.com/in/abdesattar-mazouzi6/)  
-- **Email**: sattarmazouzi@outlook.com  
+- **GitHub**   : [github.com/abdesattar-mazouzi](https://github.com/Sattar-mazouzi/)  
+- **LinkedIn** : [linkedin.com/in/abdesattar-mazouzi](https://www.linkedin.com/in/abdesattar-mazouzi6/)  
+- **Email**    : sattarmazouzi@outlook.com  
 
----
+--- 
+_Vist my Blog_: [Abdesattar blog](https://sattar-mazouzi.github.io/Abdesattar-blog/)
 
 
